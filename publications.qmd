@@ -34,7 +34,7 @@ Bertelmann, R. & Pampel, H. (2011). “Data Policies” im Spannungsfeld zwische
 
 ### Journal Articles (peer-reviewed)
 
-Klump, J., Wyborn, L., Wu, M., Strecker, D., Pampel, H., & Rothfritz, L. (2026). What do we mean by ‘version’? Actionable guidelines for the versioning of data. *Data Science Journal*, *25*, 37. [https://doi.org/10.5334/dsj-2026-037](#0){.uri}
+Klump, J., Wyborn, L., Wu, M., Strecker, D., Pampel, H., & Rothfritz, L. (2026). What do we mean by ‘version’? Actionable guidelines for the versioning of data. *Data Science Journal*, *25*, 37. <https://doi.org/10.5334/dsj-2026-037>
 
 Ochsner, C., & Pampel, H. (2026). The future of scholarly blogs: Scholarly bloggers’ perspectives on long‐term preservation. *Journal of the Association for Information Science and Technology*, *77*(11), 1457–1473. <https://doi.org/10.1002/asi.70126>
 
@@ -433,6 +433,8 @@ Matthias, L., Pampel, H., Lange, M., Schirrwagen, J., Rösch, H., & Höfting, J.
 Schielke, J., Ochsner, C., & Pampel, H. (2026, September 30). *Anforderungskatalog für eine kooperative Informationsinfrastruktur für die langfristige Verfügbarkeit von Wissenschaftsblogs*. Open-Access-Tage 2026, Linz, Austria. <https://doi.org/10.5281/zenodo.23533278>
 
 Pampel, H., & Ochsner, C. (2026, October 29). *Künstliche Intelligenz in der internen Wissenschaftskommunikation*. 46. Jahrestagung der Arbeitsgemeinschaft sportwissenschaftlicher Bibliotheken (AGSB), Magdeburg, Germany. <https://doi.org/10.5281/zenodo.23762176>
+
+Mittermaier, B., Jahn, N., Krolak, J., Pampel, H., & Strecker, D. (2026, November 24). *Open Science Monitor Germany: Building a national infrastructure for comprehensive monitoring of research outputs*. 2026 Conference of the Barcelona Declaration on Open Research Information, Berlin, Germany. <https://doi.org/10.34734/FZJ-2026-06905>
 
 Meistring, M., Genderjahn, S., Juckeland, G., Ferguson, L. M., Pampel, H., & Vleugel, M. (2025, February 18). *Forschungsbewertung im Wandel: Ansätze für Anerkennung und FAIRness bei Helmholtz*. RDA Deutschland Tagung 2025 (RDA-DE 2025), Potsdam, Germany. <https://doi.org/10.5281/zenodo.14851458>
 
